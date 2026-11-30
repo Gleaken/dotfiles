@@ -9,7 +9,15 @@
 
 hl.monitor({
     output    = MONITOR1,
-    mode      = "3840x1200@120",
+    mode      = "2560x1440@199.99",
     position  = "auto",
     scale     = "auto",
+})
+
+hl.monitor({
+    output    = MONITOR2,
+    mode      = "2560x1440@199.99",
+    position  = "-1440x-700",
+    scale     = "auto",
+    transform = 1
 })
